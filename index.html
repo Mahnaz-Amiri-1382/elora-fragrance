@@ -18,8 +18,7 @@ html
 <nav class="links">
 <a class="active" href="index.html">خانه</a>
 <a href="about.html">درباره ما</a>
-<a href="#products" onclick="document.querySelectorAll('.links a').forEach(a=>a.classList.remove('active')); this.classList.add('active')">محصولات</a><a href="contact.html">ارتباط با ما</a>
-</nav>
+<a href="#products" onclick="event.preventDefault(); document.querySelectorAll('.links a').forEach(a=>a.classList.remove('active')); this.classList.add('active'); document.getElementById('products').scrollIntoView({behavior:'smooth'});">محصولات</a></nav>
 <a class="nav-cta" href="#products">کشف رایحه‌ها　←</a>
 </div>
 </header>
