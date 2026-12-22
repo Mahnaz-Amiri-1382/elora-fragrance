@@ -1,4 +1,4 @@
-html
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -8,7 +8,6 @@ html
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
 <header>
 <div class="container nav">
 <a class="brand" href="index.html">
@@ -18,11 +17,12 @@ html
 <nav class="links">
 <a class="active" href="index.html">خانه</a>
 <a href="about.html">درباره ما</a>
-<a href="#products" onclick="event.preventDefault(); document.querySelectorAll('.links a').forEach(a=>a.classList.remove('active')); this.classList.add('active'); document.getElementById('products').scrollIntoView({behavior:'smooth'});">محصولات</a></nav>
-<a class="nav-cta" href="#products">کشف رایحه‌ها　←</a>
+<a href="index.html#products">محصولات</a>
+<a href="contact.html">ارتباط با ما</a>
+</nav>
+<a class="nav-cta" href="index.html#products">کشف رایحه‌ها　←</a>
 </div>
 </header>
-
 <main>
 <section class="container hero">
 <div class="hero-copy">
@@ -34,17 +34,14 @@ html
 <a class="btn-outline" href="about.html">داستان الورا</a>
 </div>
 </div>
-<div class="hero-visual" role="img" aria-label="عطر لوکس الورا">
-    <img src="images/hero.jpg" alt="عطر الورا" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;">
-</div></section>
-
+<div class="hero-visual" role="img" aria-label="تصویر عطر لوکس"></div>
+</section>
 <section class="container features">
 <div class="feature"><b>✧ اصالت و کیفیت</b><span>انتخاب رایحه‌های ماندگار</span></div>
 <div class="feature"><b>♧ بسته‌بندی خاص</b><span>توجه به جزئیات هر سفارش</span></div>
 <div class="feature"><b>➤ ارسال سریع</b><span>همراه شما در سراسر کشور</span></div>
 <div class="feature"><b>♡ پشتیبانی</b><span>همراهی در انتخاب رایحه</span></div>
 </section>
-
 <section class="container" id="products">
 <div class="section-head">
 <div>
@@ -53,10 +50,9 @@ html
 </div>
 <span class="eyebrow">ELORA COLLECTION</span>
 </div>
-
 <div class="products">
 <article class="product">
-<img src="images/amber.jpg" alt="عطر عنبر طلایی">
+<img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80" alt="بطری عطر لوکس">
 <div class="product-info">
 <span class="tag">پرفروش</span>
 <h3>عنبر طلایی</h3>
@@ -64,9 +60,8 @@ html
 <div class="price">۳,۸۵۰,۰۰۰ تومان</div>
 </div>
 </article>
-
 <article class="product">
-<img src="images/rose.jpg" alt="عطر رز مخملی">
+<img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80" alt="عطر زنانه">
 <div class="product-info">
 <span class="tag">جدید</span>
 <h3>رز مخملی</h3>
@@ -74,9 +69,8 @@ html
 <div class="price">۴,۲۰۰,۰۰۰ تومان</div>
 </div>
 </article>
-
 <article class="product">
-<img src="images/wood.jpg" alt="عطر چوب و دود">
+<img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80" alt="عطر مردانه">
 <div class="product-info">
 <span class="tag">ویژه</span>
 <h3>چوب و دود</h3>
@@ -84,9 +78,8 @@ html
 <div class="price">۵,۱۰۰,۰۰۰ تومان</div>
 </div>
 </article>
-
 <article class="product">
-<img src="images/dawn.jpg" alt="عطر سپیده‌دم">
+<img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=700&q=80" alt="شیشه عطر">
 <div class="product-info">
 <span class="tag">محبوب</span>
 <h3>سپیده‌دم</h3>
@@ -96,14 +89,12 @@ html
 </article>
 </div>
 </section>
-
 <section class="container banner">
 <h2>رایحه‌ای که فراموش نمی‌شود</h2>
 <p>عطر مناسب خودت را پیدا کن و حضورت را به خاطره‌ای ماندگار تبدیل کن.</p>
 <a class="btn" href="contact.html">برای انتخاب راهنمایی بگیر</a>
 </section>
 </main>
-
 <footer>
 <div class="container">
 <div class="footer-grid">
@@ -133,6 +124,5 @@ html
 <div class="copyright">© تمامی حقوق این وب‌سایت برای الورا محفوظ است.</div>
 </div>
 </footer>
-
 </body>
 </html>
